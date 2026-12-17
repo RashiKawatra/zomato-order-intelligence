@@ -10,7 +10,7 @@ from src.features import build_pipeline, training_freq_counts
 ROOT = Path(__file__).resolve().parents[1]
 TRAIN_PATH = ROOT / "data" / "train.csv"
 TEST_PATH = ROOT / "data" / "test.csv"
-MODEL_PATH = ROOT / "models" / "lasso_eta_pipeline.joblib"
+MODEL_PATH = ROOT / "models" / "eta_pipeline.joblib"
 PREDICTION_PATH = ROOT / "data" / "predictions" / "eta_predictions.csv"
 
 # Load datasets

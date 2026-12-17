@@ -1,0 +1,8 @@
+{
+ "threshold": 0.62,
+ "model": "(e) XGBoost, scale_pos_weight",
+ "fn_cost_inr": 120,
+ "fp_cost_inr": 15,
+ "oof_cost_inr_per_1000": 5701.818561872909,
+ "chosen_on": "training out-of-fold probabilities"
+}
