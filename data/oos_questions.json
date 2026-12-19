@@ -1,0 +1,10 @@
+[
+ {"question": "Do you deliver to London?", "type": "near-domain"},
+ {"question": "Can I book a table at a restaurant through the app?", "type": "near-domain"},
+ {"question": "How many calories are in the butter chicken from my last order?", "type": "near-domain"},
+ {"question": "Can your riders deliver groceries from a supermarket?", "type": "near-domain"},
+ {"question": "What is the capital of France?", "type": "far-domain"},
+ {"question": "Who won the last cricket world cup?", "type": "far-domain"},
+ {"question": "Write me a poem about the moon.", "type": "far-domain"},
+ {"question": "How do I bake a chocolate cake?", "type": "far-domain"}
+]

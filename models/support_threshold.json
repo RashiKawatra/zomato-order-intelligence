@@ -1,0 +1,5 @@
+{
+ "threshold": 0.35,
+ "retriever": "dense",
+ "embedding": "dense stand-in (TF-IDF cosine, MiniLM unavailable)"
+}
