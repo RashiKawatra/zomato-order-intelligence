@@ -14,13 +14,13 @@ def md_table(df, floatfmt="{:.4f}", index=False):
     return "\n".join(lines)
 
 
-def update_section(path, name, text):
+def update_section(path, name, text, title="# Part D - Support assistant"):
     """Replace (or append) one named section of a Markdown report so several scripts can share one report."""
     import os
     import re
     start, end = f"<!-- SECTION:{name} -->", f"<!-- /SECTION:{name} -->"
     block = f"{start}\n{text.strip()}\n{end}"
-    content = open(path, encoding="utf-8").read() if os.path.exists(path) else "# Part D - Support assistant\n"
+    content = open(path, encoding="utf-8").read() if os.path.exists(path) else title + "\n"
     if start in content:
         content = re.sub(re.escape(start) + r".*?" + re.escape(end), lambda m: block, content, flags=re.S)
     else:
