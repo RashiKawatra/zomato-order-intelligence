@@ -51,3 +51,26 @@ PYTHONPATH=. python scripts/partA_data_audit.py
 - Part A script prints: all cleaning assertions passed, cleaned row count 11,960, NumPy vs pandas difference below 1e-6, and writes `reports/partA_data_audit.md`.
 
 (On Windows PowerShell, set the path first: `$env:PYTHONPATH="."`, then run the python command.)
+## Part E: Serving and Responsible AI
+
+Part E adds a FastAPI serving layer for ETA prediction, cancellation-risk prediction and customer support.
+
+### API endpoints
+- GET /health, /info and /metrics
+- POST /predict/eta
+- POST /predict/cancel-risk
+- POST /support/ask
+
+### MLOps and responsible AI
+- Prediction monitoring and latency metrics
+- PSI-based feature drift detection
+- Automated release gates
+- ETA and cancellation-risk model cards
+- City-wise fairness evaluation
+- Cost-sensitive thresholds and human oversight bands
+
+### Verification
+Run python tests/api_checks.py and python scripts/partE_verification.py from the repository root.
+
+The tested fallback configuration uses a deterministic LLM stub and TF-IDF retrieval. Real Qwen, MiniLM and cross-encoder execution has not been verified.
+
